@@ -1,0 +1,7 @@
+{
+  "name": "Shiny - Enterprise E-Commerce Ecosystem",
+  "description": "A luxury, high-end e-commerce platform with multi-tenant architectures: Public Store, Admin Panel, and Super Admin Control System.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
